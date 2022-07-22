@@ -5,7 +5,7 @@
 > quote 
   block
 
-` some code
+`some code
 
 ```
 int block;
