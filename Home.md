@@ -4,3 +4,11 @@
 
 > quote 
   block
+
+` some code
+
+```
+int block;
+char of;
+string code;
+```
